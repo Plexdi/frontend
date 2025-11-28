@@ -37,14 +37,14 @@ export const artworks: Artwork[] = [
   },
   {
     id: "5",
-    title: "Warrior Princess",
+    title: "Bridge Sketch",
     category: "Character",
     imageUrl: "/miana-background.png",
     year: "2025"
   },
   {
     id: "6",
-    title: "Sunset Sketch",
+    title: "Night bridge Sketch",
     category: "Sketch",
     imageUrl: "/miana-night-bridges.png",
     year: "2025"
