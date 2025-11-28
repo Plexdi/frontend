@@ -32,7 +32,7 @@ export default function About() {
               <p>
                 My work is heavily inspired by Ghibli films, and 
                 video game lore. When I&apos;m not drawing, I&apos;m probably drinking Bubble Tea, 
-                playing Stardew Valley, or petting a cat.
+                playing Valorant, or petting a cat.
               </p>
             </div>
 
